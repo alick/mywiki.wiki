@@ -1,4 +1,23 @@
 # Git #
+
+## 简介 ##
+
+* the stupid content tracker
+
+## 安装 ##
+
+Linux:
+
+* 只需从软件源下载安装即可。
+* 需要最新版本的话，从 [Google Code][git-core] 上下载源码包编译安装。
+安装好之后可以用 git 克隆官方仓库，跟进最新代码了。
+
+[git-core]: http://code.google.com/p/git-core/downloads/list
+
+Windows:
+
+* 使用 [msysGit](http://msysgit.github.com/)
+
 ## 初始配置 ##
 
 ### 用户名和邮箱 ###
@@ -208,6 +227,16 @@ A: `git push remote_name :refs/tags/tag_name`
 
 ## 更多参考资料 ##
 
-有一些中文文档也是很不错的。参见[这里][git-doc-links]。
-
-[git-doc-links]: http://learn.tsinghua.edu.cn:8080/2008011211/html/git.html
+1. [Pro Git 中文版](http://progit.org/book/zh/)电子版。很不错的入门书。其中有对版本控制的介绍。
+1. [The Git Community Book](http://book.git-scm.com/)，
+   [pdf下载](http://book.git-scm.com/book.pdf)。 这是 Git 官网的指导书。
+1. [GIT MAGIC](http://www-cs-students.stanford.edu/~blynn/gitmagic/index.html)，
+   [（中文版）](http://docs.google.com/View?id=dfwthj68_675gz3bw8kj)
+1. [Git Quick Reference](http://jonas.nitro.dk/git/quick-reference.html)
+1. [cheat sheet](http://cheat.errtheblog.com/s/git)
+1. [Git By Example](http://sysmonblog.co.uk/misc/git_by_example/)
+1. [git使用指南](http://sites.google.com/a/kingofat.com/wiki/git-tutorial)比较基础，一般够用了
+1. [GIT中文教程](http://www.kuqin.com/docs/gittutorcn.html)，貌似有点旧
+1. [Google Tech Talk: Linus Torvalds on git](http://www.youtube.com/watch?v=4XpnKHJAok8)，
+讲稿 [在线](https://git.wiki.kernel.org/index.php/LinusTalk200705Transcript)
+1. [git tips](http://mislav.uniqpath.com/2010/07/git-tips/)
