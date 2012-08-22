@@ -1,5 +1,7 @@
 # Git #
 
+[[_TOC_]]
+
 ## 简介 ##
 
 * the stupid content tracker
