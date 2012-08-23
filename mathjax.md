@@ -23,10 +23,7 @@ There are two solutions to \(ax^2 + bx + c = 0\) and they are
 
 ### Euler's formula
 \[
-\begin{equation}
-  \mathrm{e}^{\mathrm{j} \omega t} = \cos(\omega t) + \mathrm{j} \sin(\omega t) .
-  \label{Euler}
-\end{equation}
+\mathrm{e}^{\mathrm{j} \omega t} = \cos(\omega t) + \mathrm{j} \sin(\omega t) .
 \]
 
 ### Fourier transform
