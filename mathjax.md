@@ -18,16 +18,13 @@ Check its [hompage](http://www.mathjax.org/) for more info.
 ### Quadratic equation
 
 There are two solutions to \(ax^2 + bx + c = 0\) and they are
+
 \[ x = {-b \pm \sqrt{b^2-4ac} \over 2a}. \]
 
 ### Euler's formula
 \[
-\newcommand{\upj}{\mathrm{j}}
-\newcommand{\upe}{\mathrm{e}}
-\]
-\[
 \begin{equation}
-  \upe^{\upj \omega t} = \cos(\omega t) + \upj \sin(\omega t) .
+  \mathrm{e}^{\mathrm{j} \omega t} = \cos(\omega t) + \mathrm{j} \sin(\omega t) .
   \label{Euler}
 \end{equation}
 \]
@@ -35,7 +32,7 @@ There are two solutions to \(ax^2 + bx + c = 0\) and they are
 ### Fourier transform
 
 \[
-F(\omega) = \int_{-\infty}^{\infty} f(t) \upe^{-\upj\omega t} \mathrm{d}t .
+F(\omega) = \int_{-\infty}^{\infty} f(t) \mathrm{e}^{-\mathrm{j}\omega t} \mathrm{d}t .
 \]
 
 \[ \mathcal{F}(\delta(\omega)) = 1 . \]
