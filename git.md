@@ -1,3 +1,7 @@
+% Git
+% Alick Zhao
+% 2012/08/26
+
 # Git #
 
 [[_TOC_]]
