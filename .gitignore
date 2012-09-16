@@ -1,1 +1,3 @@
 *.mediawiki
+*.html
+tmp*
