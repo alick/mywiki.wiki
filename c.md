@@ -20,10 +20,12 @@ C语言的特点是高效、灵活。它的移植性很好。因为它兼有高�
 
 有一些实用工具值得一提：
 
--   splint
--   cproto
--   cdecl
--   valgrind
+- splint: lint tool
+- cproto: 自动生成头文件中所需的原型声明
+- cdecl: 识别复杂原型声明
+- valgrind: 检测内存泄漏
+- ccache: 用缓存加速编译
+- colorgcc: 彩色化 gcc/g++/ccache 的输出
 
 ## 项目构建
 
@@ -50,7 +52,7 @@ CMake:
     cmake .. # enable/disable components with options like -DENABLE_XXX=On/Off
     make
 
-## Tips from "Expert C Programming"
+## Tips from 《C专家编程》(Expert C Programming)
 
 - “始终将 -l 函数库选项放在编译命令行的最右边。”编译命令行上静态链接库的顺序是非常重要的。符号通常以从左到右的顺序去解析。如果在自己代码前引入静态库，那么事实上不会从函数库 中提取任何符号。
 
