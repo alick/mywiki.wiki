@@ -233,16 +233,13 @@ A: `git push remote_name :refs/tags/tag_name`
 
 ## 更多参考资料 ##
 
-1. [Pro Git 中文版](http://progit.org/book/zh/)电子版。很不错的入门书。其中有对版本控制的介绍。
-1. [The Git Community Book](http://book.git-scm.com/)，
-   [pdf下载](http://book.git-scm.com/book.pdf)。 这是 Git 官网的指导书。
+1. [Pro Git 中文版](http://git-scm.com/book/zh/)电子版。很不错的入门书。其中有对版本控制的介绍。
 1. [GIT MAGIC](http://www-cs-students.stanford.edu/~blynn/gitmagic/index.html)，
    [（中文版）](http://docs.google.com/View?id=dfwthj68_675gz3bw8kj)
 1. [Git Quick Reference](http://jonas.nitro.dk/git/quick-reference.html)
 1. [cheat sheet](http://cheat.errtheblog.com/s/git)
 1. [Git By Example](http://sysmonblog.co.uk/misc/git_by_example/)
-1. [git使用指南](http://sites.google.com/a/kingofat.com/wiki/git-tutorial)比较基础，一般够用了
-1. [GIT中文教程](http://www.kuqin.com/docs/gittutorcn.html)，貌似有点旧
-1. [Google Tech Talk: Linus Torvalds on git](http://www.youtube.com/watch?v=4XpnKHJAok8)，
+1. [Git 使用指南](http://sites.google.com/a/kingofat.com/wiki/git-tutorial)比较基础，一般够用了
+1. [Google Tech Talk: Linus Torvalds on Git](https://www.youtube.com/watch?v=4XpnKHJAok8)，
 讲稿 [在线](https://git.wiki.kernel.org/index.php/LinusTalk200705Transcript)
-1. [git tips](http://mislav.uniqpath.com/2010/07/git-tips/)
+1. [Git tips](http://mislav.uniqpath.com/2010/07/git-tips/)
