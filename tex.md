@@ -26,6 +26,13 @@ CTAN 镜像：[清华][tuna]、[厦大][xmu]、[中科院][ctex] [等][more]
 宽图形的处理可以用其中提到的 [narrow 环境](http://www.ctex.org/documents/latex/graphics/node90.html)，
 单行的宽图形还可以用 `\makebox` 的方式，参考[这里](http://tex.stackexchange.com/questions/16582/center-figure-that-is-wider-than-textwidth)。
 
+## 代码
+
+- 简单的可以直接用 verbatim 环境
+- 需要语法高亮、自动折行可以用 listings 宏包
+- 算法伪代码的排版，可以用 algorithmicx 宏包，示例参见其文档。
+  还有其他选择，参见 [WikiBook](en.wikibooks.org/wiki/LaTeX/Algorithms_and_Pseudocode)。
+
 ## 参考文献
 
 ### bibtex
