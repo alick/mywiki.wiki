@@ -1,5 +1,15 @@
 # WordPress
 
+## Introduction
+
+* written in PHP
+* GPL Licensed
+* extensible: theme and plugin system
+
+## Upgrade
+
+Do check the [official guide](http://codex.wordpress.org/Upgrading_WordPress_Extended).
+
 ## As a CMS
 
 Some links:
