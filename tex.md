@@ -13,7 +13,7 @@
 
 选择 TeX Live 时，推荐使用网络安装的方案，此时需要要稳定的网络连接，
 且尽量选择距离较近的 CTAN 镜像以节约时间。中国大陆的 CTAN 镜像有
-[清华][tuna]、[厦大][xmu]、[中科院][ctex]。更多镜像见 [此][more]。
+[清华][tuna]、[厦大][xmu]、[中科院][ctex] 等。更多镜像见 [此][more]。
 
 [tuna]: http://mirrors.tuna.tsinghua.edu.cn/
 [xmu]: http://mirrors.xmu.edu.cn/
@@ -28,13 +28,13 @@
 [tex.sx](http://tex.stackexchange.com) 是一个很好的 TeX 问答平台，
 有许多高质量的问题和解答。
 
-中文社区有 NEWSMTH 的 TeX 版面，以及 [CTeX BBS](http://bbs.ctex.org) 等。
-新手务必阅读水木 TeX 版的简短的 [FAQ](http://www.newsmth.net/nForum/#!article/TeX/282515) 。
+中文社区有水木社区的 [TeX 版面](http://www.newsmth.net/nForum/#!board/TeX)，
+以及 [CTeX BBS](http://bbs.ctex.org) 等。
+新手请务必阅读水木 TeX 版的简短的 [FAQ](http://www.newsmth.net/nForum/#!article/TeX/282515) 。
+
+注意：下面的几个小节讨论的都是 LaTeX 宏包，它们可能并不适用于 Plain TeX, ConTeXt 等格式。
 
 ## 数学
-
-注意：下面的几个小节讨论的都是 LaTeX 宏包，
-它们可能并不适用于 Plain TeX, ConTeXt 等格式。
 
 当文档中有较多数学公式时，amsmath 宏包几乎是必不可少的。
 amsthm 对 LaTeX 的定理环境进行了增强。
