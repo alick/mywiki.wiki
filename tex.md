@@ -34,6 +34,14 @@
 
 注意：下面的几个小节讨论的都是 LaTeX 宏包，它们可能并不适用于 Plain TeX, ConTeXt 等格式。
 
+## 常用的参考文档
+
+TeX Live 套装会随宏包安装相应的文档，可以用命令 `texdoc 文档名` 查阅，一些常用的文档如下：
+
+* symbols 符号大全
+* latexsheet 小抄 (Cheat Sheet)
+* l2tabu 注意事项、过时命令和宏包
+
 ## 数学
 
 当文档中有较多数学公式时，amsmath 宏包几乎是必不可少的。
@@ -45,12 +53,21 @@ TeX Live 用户可以用 `texdoc mathmode` 命令查看。
 
 在物理化学工程相关的文档中，使用 siunitx 宏包处理带单位的数字。
 
+内积符号：`\langle`
+
 ## 插图
 
 必读：[《LaTeX2e插图指南》](http://www.ctex.org/documents/latex/graphics/)
 
 宽图形的处理可以用其中提到的 [narrow 环境](http://www.ctex.org/documents/latex/graphics/node90.html)，
 单行的宽图形还可以用 `\makebox` 的方式，参考[这里](http://tex.stackexchange.com/questions/16582/center-figure-that-is-wider-than-textwidth)。
+
+子图：subcaption 宏包。subfigure 已过时。subfig 亦已过时，但仍是使用 IEEEtran 文档类时的首选。（参考 IEEEtran 文档）
+
+## 表格
+
+- table, tabular 环境：基本功能
+- pgfplotstable 导入外部数据文件（有强大的格式定制功能）
 
 ## 代码
 
