@@ -22,7 +22,7 @@ C语言的特点是高效、灵活。它的移植性很好。因为它兼有高�
 
 - splint: lint tool
 - cproto: 自动生成头文件中所需的原型声明
-- cdecl: 识别复杂原型声明
+- cdecl: 识别复杂原型声明 （读音：see-deck-ll）
 - valgrind: 检测内存泄漏
 - ccache: 用缓存加速编译
 - colorgcc: 彩色化 gcc/g++/ccache 的输出
