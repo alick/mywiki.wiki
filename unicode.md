@@ -25,6 +25,12 @@ U+1F601 – U+1F640 (?)
 
 E.g.: <span style="font-size: 300%">😷</span>
 
+## Characters
+
+- ☐ U+2610 BALLOT BOX
+- ☑ U+2611 BALLOT BOX WITH CHECK
+- ☒ U+2612 BALLOT BOX WITH X
+
 ## Pinyin Tonic Marks
 
 See [Test charts for tonal pinyin in Unicode Web pages][pinyin].
