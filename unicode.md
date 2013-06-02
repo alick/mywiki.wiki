@@ -10,7 +10,7 @@ Range: 0x000000–0x10FFFF （共 0x110000 个）
 ## Encodings
 
 * UTF-8，变长（1–4 个字节）
-* UTF-16，**变长**（1–2 个字节），是已经废弃的 UCS-2 的后继（替代）。
+* UTF-16，**变长**（1–2 个字节），是已经废弃的 UCS-2 的后继（替代）。[是否有害？](http://programmers.stackexchange.com/questions/102205/should-utf-16-be-considered-harmful)
 * UTF-32，定长编码
 
 ### UTF-8 ###
@@ -30,6 +30,10 @@ E.g.: <span style="font-size: 300%">😷</span>
 - ☐ U+2610 BALLOT BOX
 - ☑ U+2611 BALLOT BOX WITH CHECK
 - ☒ U+2612 BALLOT BOX WITH X
+
+## Puncations
+
+- · U+00B7 MIDDLE DOT 用作中文的间隔号（外国人名等）
 
 ## Pinyin Tonic Marks
 
