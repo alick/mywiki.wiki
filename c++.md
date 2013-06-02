@@ -11,6 +11,10 @@ On Fedora, you can install it by `sudo yum install libstdc++-docs`.
 * <http://www.cplusplus.com/reference/>
 * <http://en.cppreference.com/w/cpp>
 
+## Specific topics
+
+* [Const Correctness](http://www.cprogramming.com/tutorial/const_correctness.html)
+
 ## Tools
 
 ### Compiler
