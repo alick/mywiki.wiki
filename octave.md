@@ -24,6 +24,14 @@
 * `print_usage`
 * `fflush`
 * `localtime`
+* `stdout`, `stderr`, `stdin`
+
+### 不同行为
+
+输出缓冲：Matlab 的 `fopen` 系列函数默认情况下会自动 flush，`disp` 也会。Matlab 的 `fopen` 提供 `W` `A` 模式禁用自动 flush，这可以用来[提升文件读写性能][fwrite-perf]。不过有报告说 disp 也会被缓冲，可以用 `system_dependent(7)` [禁用][matlab-buffer]，这可能和系统相关。Matlab 默认未启用命令行窗口的分页查看。Octave 中，默认不会自动 flush，需要手动使用 `fflush` 函数。在打印到标准输出时，默认使用分页查看器，会有缓冲，因此无法即时看到数据进度，可以在命令行界面用 `more off` 临时禁用分页。
+
+[fwrite-perf]: http://undocumentedmatlab.com/blog/improving-fwrite-performance/
+[matlab-buffer]: http://www.mathworks.com/matlabcentral/newsreader/view_thread/13523
 
 ## Pitfalls
 
