@@ -2,14 +2,16 @@
 * 解释型语言，与 MATLAB 语言兼容，但语法有一些扩展
 * 数值计算工具，还有音频、图像等信号处理工具箱
 * 自由软件，是 GNU 项目的一部分。主页[在此](http://www.gnu.org/software/octave/)。
-
 * 绘图使用了外部工具 gnuplot，绘图标注支持 LaTeX 数学公式语法
 
 ## 与 Matlab 的兼容性 ##
 
 ### 缺失特性 ###
-* 返回函数句柄。Matlab 可以让函数返回一个函数句柄，Octave 尚不支持
-  (as of hg commit acf0addfc610, 2012/11/23)
+* 返回函数句柄。Matlab 可以让函数返回一个函数句柄（包括嵌套函数、匿名函数），Octave 中可以返回匿名函数，尚不支持嵌套函数，3.8 版本或将支持嵌套函数。
+
+* 单元测试：MATLAB 自 R2013a 起，引入了[内置的单元测试框架](http://www.mathworks.com/help/matlab/matlab-unit-test-framework.html)。旧版本用户可以用 [xUnit](http://www.mathworks.com/matlabcentral/fileexchange/22846-matlab-xunit-test-framework)（已无进一步开发计划）。查看[更多单元测试框架](http://en.wikipedia.org/wiki/List_of_unit_testing_frameworks#MATLAB)。
+
+* 异常/错误处理：Octave 支持 try catch 异常处理，在 catch 中使用 `lasterr`, `lasterror` 以获取错误信息。MATLAB 中这种方式仍然可用，但不再鼓励。这是因为 MATLAB 实现了面向对象风格的 MException 类。
 
 ### 独有特性 ###
 语法：
@@ -25,6 +27,10 @@
 * `fflush`
 * `localtime`
 * `stdout`, `stderr`, `stdin`
+
+绘图：
+
+* 有 fltk 和 gnuplot 两个后端，使用 `graphics_toolkit` 函数进行切换。
 
 ### 不同行为
 
