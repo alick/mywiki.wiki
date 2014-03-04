@@ -13,6 +13,8 @@
 
 * 异常/错误处理：Octave 支持 try catch 异常处理，在 catch 中使用 `lasterr`, `lasterror` 以获取错误信息。MATLAB 中这种方式仍然可用，但不再鼓励。这是因为 MATLAB 实现了面向对象风格的 MException 类。
 
+* 并行处理。Octave 可以识别 parfor 关键词，但并不会真正地并行处理。Octave 没有 matlabpool 函数。
+
 ### 独有特性 ###
 语法：
 
