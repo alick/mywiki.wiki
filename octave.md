@@ -43,7 +43,7 @@
 [fwrite-perf]: http://undocumentedmatlab.com/blog/improving-fwrite-performance/
 [matlab-buffer]: http://www.mathworks.com/matlabcentral/newsreader/view_thread/13523
 
-## Pitfalls
+## 陷阱
 
 ### 下标从1开始计数
 
@@ -61,3 +61,7 @@
     2]; % a is a row vector.
     a = [1...
     2]; % syntax error!
+
+## 参考资料
+
+[Matlab 标注中可用的 TeX 符号列表](http://www.mathworks.com/help/techdoc/ref/text_props.html#String)（默认隐藏，点击 TeX Character Sequence Table 链接可见）
