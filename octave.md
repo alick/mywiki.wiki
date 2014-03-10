@@ -30,6 +30,7 @@
 * `localtime`
 * `stdout`, `stderr`, `stdin`
 * `columns`, `rows`（Matlab 中用 `size(A, DIM)` 替代）
+* `assert` 中条件判断可以是向量逻辑表达式，Matlab 中只能是标量。
 
 绘图：
 
@@ -61,6 +62,10 @@
     2]; % a is a row vector.
     a = [1...
     2]; % syntax error!
+
+### 绘图
+
+Octave 3.6.4 版本使用 gnuplot 后端绘图时，不识别虚线、点划线等线型；换用 fltk 后端则可以。
 
 ## 参考资料
 
