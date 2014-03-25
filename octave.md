@@ -15,6 +15,8 @@
 
 * 并行处理。Octave 可以识别 parfor 关键词，但并不会真正地并行处理。Octave 没有 matlabpool 函数。
 
+* 绘图细节。Matlab 的 axis/xlim/ylim/zlim 函数允许使用 Inf 代表自动设置坐标轴区间端点，Octave 3.8 及以前版本[没有这一特性](http://savannah.gnu.org/bugs/?41933)，代码库中已经修复。
+
 ### 独有特性 ###
 语法：
 
