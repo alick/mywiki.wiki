@@ -33,6 +33,7 @@
 * `stdout`, `stderr`, `stdin`
 * `columns`, `rows`（Matlab 中用 `size(A, DIM)` 替代）
 * `assert` 中条件判断可以是向量逻辑表达式，Matlab 中只能是标量。
+* `e` 得到自然对数的底数 (e=2.71828...)，或者全 e 的矩阵。
 
 绘图：
 
@@ -45,6 +46,8 @@
 
 [fwrite-perf]: http://undocumentedmatlab.com/blog/improving-fwrite-performance/
 [matlab-buffer]: http://www.mathworks.com/matlabcentral/newsreader/view_thread/13523
+
+绘图对数坐标：Matlab 中如果在 semilogx 等绘图之前使用了 hold on，绘图将保持使用线性坐标。要使结果为对数坐标，需要先 semilogx 再 hold on，或者最后 `set(gca, 'xscale', 'log')`，详见[本链接](http://www.mathworks.com/matlabcentral/answers/95921)。使用 polar 函数绘制极坐标图时也有类似现象。Octave 中先 hold on 再 semilogx 结果会是对数坐标。
 
 ## 陷阱
 
