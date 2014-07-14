@@ -30,6 +30,15 @@ The pronunications are in IPA, and taken from Wikitionary.
 - "travelling" in Commonwealth, "traveling" in US
 - "due to the following reasons" is OK
 - "regarding", "concerning", "as for" are good; "in regards to" is bad; "in regard to", "as regards" are ugly.
+- in spatial-temporal domain, over time and space
+
+## Nice Phrases
+
+- tough to put in practice
+- among other advantages
+- facilitate
+- time resolution
+- to this end
 
 ## Punctuations
 
