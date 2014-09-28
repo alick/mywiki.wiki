@@ -28,9 +28,12 @@ The pronunications are in IPA, and taken from Wikitionary.
 
 - aim at sth, aim to do sth
 - "travelling" in Commonwealth, "traveling" in US
+- "fulfil" in UK, "fulfill" in US
 - "due to the following reasons" is OK
+- transmitter (double t)
 - "regarding", "concerning", "as for" are good; "in regards to" is bad; "in regard to", "as regards" are ugly.
 - in spatial-temporal domain, over time and space
+- "classical" is narrower, and usually relates to well-defined historical periods; "classic" is broader.
 
 ## Nice Phrases
 
