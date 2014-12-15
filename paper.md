@@ -21,6 +21,7 @@ Here are some commonly misspoken words with their (Americal English) pronunicati
 - regime    /rəˈʒim/, /ˈreɪʒim/
 - tilde     /ˈtɪldə/, /ˈtɪldi/
 - variable  /ˈveɹ.i.ə.bl̩/, /ˈvæɹ.i.ə.bl̩/
+- mechanism /ˈmɛkənɪzm/
 
 The pronunications are in IPA, and taken from Wikitionary.
 
