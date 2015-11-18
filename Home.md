@@ -2,6 +2,6 @@ Hi there! Welcome to alick's personal wiki site. The wiki contents mostly falls 
 
 It is version controlled by git, and hosted at [Github](https://github.com/alick/mywiki/wiki/).
 
-To access it locally on your compter, you need to clone the repo at [Github](https://github.com/alick/mywiki/wiki), and install [gollum](https://github.com/github/gollum).
+To access it locally on your compter, you need to clone the [wiki repo](https://github.com/alick/mywiki/wiki.git) (Check the bottom-right corner of this webpage!), and install [gollum](https://github.com/github/gollum).
 
 Have fun!
