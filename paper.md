@@ -4,26 +4,29 @@
 
 [How to Read a Paper](http://blizzard.cs.uwaterloo.ca/keshav/home/Papers/data/07/paper-reading.pdf) recommends a three-pass approach.
 
-## Suprising Words
+## Words You Might be Surprised at First Sight
 
 - novel:    new, original
 - respectively: commonly used in math paper.
 - state of the art: cutting-edge
 
-## Pronunication
+## Pronunciation
 
-Here are some commonly misspoken words with their (Americal English) pronunications:
+Here are some commonly misspoken words with their (American English) pronunciations. Unless stated otherwise, all the pronunciations are in IPA and taken from [Wiktionary](https://en.wiktionary.org).
 
 - cache     /kæʃ/ (same with cash)
 - et al.    /ɛtˈɑːl/, /eɪˈtɑːl/, /ɛtˈæl/
 - heuristic /hjuˈɹɪstɪk/, /hjʊˈɹɪstɪk/
+- mechanism /ˈmɛkənɪzm/
 - parenthesis   /pəˈrɛnθəsɪs/
 - regime    /rəˈʒim/, /ˈreɪʒim/
 - tilde     /ˈtɪldə/, /ˈtɪldi/
 - variable  /ˈveɹ.i.ə.bl̩/, /ˈvæɹ.i.ə.bl̩/
-- mechanism /ˈmɛkənɪzm/
 
-The pronunications are in IPA, and taken from Wikitionary.
+Here are some commonly misspoken names:
+
+- Bayes    /ˈbeɪz/ (cf. [Wikipedia](https://en.wikipedia.org/wiki/Thomas_Bayes))
+- Erlang   /ˈɜrlæŋ/ (cf. [Wikipedia](https://en.wikipedia.org/wiki/Erlang_%28programming_language%29))
 
 ## Tips on Word Usage
 
