@@ -1,7 +1,7 @@
-Hi there! Welcome to my personal wiki site.
+Hi there! Welcome to alick's personal wiki site. The wiki contents mostly falls into aspects like programming, software, web, standards and so on. Hope you can find some interesting and (or) useful stuff here.
 
-It is version controlled by git. The repository can be found at [Github](https://github.com/alick9188/mywiki/wiki/_access).
+It is version controlled by git, and hosted at [Github](https://github.com/alick/mywiki/wiki/).
 
-You can browse the content at [Github](https://github.com/alick9188/mywiki/wiki). If you have [gollum](https://github.com/github/gollum) installed, you can get the web interface locally.
+To access it locally on your compter, you need to clone the repo at [Github](https://github.com/alick/mywiki/wiki), and install [gollum](https://github.com/github/gollum).
 
-The wiki contents mostly falls into aspects like programming, software, web, standards and so on. Hope you can find some interesting and(or) useful stuff here.
+Have fun!
