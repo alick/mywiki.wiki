@@ -8,28 +8,26 @@
 * [TeX Live](http://tug.org/texlive/): 跨平台，Linux 下首选
 * [MacTeX](http://tug.org/mactex/): Mac OS X
 
-注：Windows 下中文用户还可以考虑使用 [CTeX 套装](http://www.ctex.org/CTeX)，
-它在 MikTeX 的基础上又添加了一些实用软件、中文配置等。
+CTeX 套装（或称套件）已经过时，不再推荐。
+注意不要将它和提供中文支持的 ctex 宏包混淆。后者可以在上述各 TeX 发行版中找到。
 
 选择 TeX Live 时，推荐使用网络安装的方案，此时需要要稳定的网络连接，
 且尽量选择距离较近的 CTAN 镜像以节约时间。中国大陆的 CTAN 镜像有
-[清华][tuna]、[厦大][xmu]、[中科院][ctex] 等。更多镜像见 [此][more]。
+[清华][tuna]、[中科院][ctex]等。更多镜像见[此][more]。
 
 [tuna]: http://mirrors.tuna.tsinghua.edu.cn/
-[xmu]: http://mirrors.xmu.edu.cn/
 [ctex]: http://ftp.ctex.org/mirrors/CTAN/
 [more]: http://dante.ctan.org/mirmon/#cn
 
 ## 寻求帮助
 
-可以在 [TeX FAQ](http://www.tex.ac.uk/cgi-bin/texfaq2html?introduction=yes)
+可以在 [TeX FAQ](https://texfaq.org)
 上找到许多问题的答案。
 
 [tex.sx](http://tex.stackexchange.com) 是一个很好的 TeX 问答平台，
 有许多高质量的问题和解答。
 
-中文社区有水木社区的 [TeX 版面](http://www.newsmth.net/nForum/#!board/TeX)，
-以及 [CTeX BBS](http://bbs.ctex.org) 等。
+中文社区有水木社区的 [TeX 版面](http://www.newsmth.net/nForum/#!board/TeX)等。
 新手请务必阅读水木 TeX 版的简短的 [FAQ](http://www.newsmth.net/nForum/#!article/TeX/282515) 。
 
 注意：下面的几个小节讨论的都是 LaTeX 宏包，它们可能并不适用于 Plain TeX, ConTeXt 等格式。
@@ -102,8 +100,8 @@ author 项中用 `and` 连接多个作者名。
 
 网站链接资源的引用可以用 `@misc`，其中在 note 域写上 `\url{链接}`。
 
+常见错误：<https://www.ece.ucdavis.edu/~jowens/biberrors.html>
+
 ## 其他
 
-### TeX 公式和 PPT
-
-一个在 PPT 中插入 LaTeX 公式的工具：[IguanaTex](http://www.technion.ac.il/~zvikabh/software/iguanatex/)。开源，支持 PowerPoint 2000–2010，32/64位 Windows 系统。
+论文写作中的常见错误：<https://www.ece.ucdavis.edu/~jowens/commonerrors.html>
