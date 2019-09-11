@@ -17,8 +17,6 @@ Blog: [A Security Comparison: Microsoft Office vs. Oracle Openoffice](http://www
 
 [EMET](http://blogs.technet.com/b/srd/archive/2011/05/18/new-version-of-emet-is-now-available.aspx)
 
-## Inter-operation
+## Inter-operability
 
-### WPS
-
-WPS 2012 可以打开部分 docx，但不能保存为 docx 格式。
+Alternatives: LibreOffice, Kingsoft WPS (mainly for Chinese market)
