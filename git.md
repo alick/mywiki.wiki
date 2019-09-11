@@ -1,28 +1,12 @@
-% Git
-% Alick Zhao
-% 2012/08/26
-
 # Git #
-
-[[_TOC_]]
 
 ## 简介 ##
 
-* the stupid content tracker
+分布式的版本控制工具。
 
 ## 安装 ##
 
-Linux:
-
-* 只需从软件源下载安装即可。
-* 需要最新版本的话，从 [Google Code][git-core] 上下载源码包编译安装。
-安装好之后可以用 git 克隆官方仓库，跟进最新代码了。
-
-[git-core]: http://code.google.com/p/git-core/downloads/list
-
-Windows:
-
-* 使用 [msysGit](http://msysgit.github.com/)
+<https://git-scm.com/downloads>
 
 ## 初始配置 ##
 
@@ -43,11 +27,16 @@ Windows:
 
 ### 配置换行符 ###
 
-Windows 下建议：
+Windows 下，如果项目是跨平台的，建议：
 
     git config --global core.autocrlf true
 
-这将使文件换行符在仓库里存为 LF，检出到工作目录后自动转换为 CRLF。
+这将使文本文件换行符在仓库里存为 LF，检出到工作目录后自动转换为 CRLF。
+如果项目只在 Windows 下可用，那么可以
+
+    git config --global core.autocrlf false
+
+禁用换行符的自动转换。
 
 Linux 下建议：
 
@@ -217,13 +206,15 @@ merge 时如果没有冲突，会自动产生新的提交（可以用 `git log` 
 
     git push
 
-## 图形界面工具 ##
+## 前端工具 ##
+
+`tig` 终端下的交互式 git 前端，方便浏览历史、查看变更等。
 
 `gitk` 可视化历史记录，版本间的修改情况等。
 
 `git-gui` 可以让你在图形界面进行 commit。
 
-tortoiseGit，类似 tortoiseSVN。
+[TortoiseGit](https://tortoisegit.org/)，类似 tortoiseSVN。
 
 ## Tips ##
 
