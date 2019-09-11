@@ -15,6 +15,8 @@ Check its [hompage](http://www.mathjax.org/) for more info.
 
 ## Demo
 
+This section is broken since github.com wiki doesn't enable mathjax support. See [upstream demo](https://www.mathjax.org/#samples) instead.
+
 ### Quadratic equation
 
 There are two solutions to \(ax^2 + bx + c = 0\) and they are
